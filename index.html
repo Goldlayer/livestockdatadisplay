@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="external-container">
+        <h2>Live Stock Data</h2>
+        <div class="container">
+            <div class="left">
+                <span>Name: </span>
+                <span>Symbol: </span>
+                <span>Price: </span>
+                <span>Time: </span>
+            </div>
+            <div class="right">
+                <span id="name"></span>
+                <span id="symbol"></span>
+                <div class="priceandicon">
+                    <span id="price"></span>
+                </div>
+                <span id="time"></span>
+            </div>
+
+        </div>
+    </div>
+    <script src="fakeStockAPI.js" type="module"></script>
+    <script src="index.js" type="module"></script>
+</body>
+</html>

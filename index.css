@@ -1,0 +1,46 @@
+.external-container {
+    text-align: center;
+    color: white;
+    width: 550px;
+    height: 450px;
+    background-color: black;
+}
+
+.container{
+    background-color: white;
+    color: gray;
+    margin-top: 50px;
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    height: 250px;
+    border: 2px solid rgba(0, 0, 0, 0.355);
+}
+span{
+    font-size: 30px;
+}
+.right{
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    text-align: left;
+}
+.left{
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    text-align: left;
+}
+.priceandicon{
+    display: flex;
+    gap: 10px;
+}
+.external-container h2 {
+    padding-top: 30px;
+}
